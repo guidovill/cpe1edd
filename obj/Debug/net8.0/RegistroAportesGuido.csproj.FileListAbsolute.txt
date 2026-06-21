@@ -1,0 +1,14 @@
+C:\Users\USUARIO\Desktop\RegistroAportesGuido\bin\Debug\net8.0\RegistroAportesGuido.exe
+C:\Users\USUARIO\Desktop\RegistroAportesGuido\bin\Debug\net8.0\RegistroAportesGuido.deps.json
+C:\Users\USUARIO\Desktop\RegistroAportesGuido\bin\Debug\net8.0\RegistroAportesGuido.runtimeconfig.json
+C:\Users\USUARIO\Desktop\RegistroAportesGuido\bin\Debug\net8.0\RegistroAportesGuido.dll
+C:\Users\USUARIO\Desktop\RegistroAportesGuido\bin\Debug\net8.0\RegistroAportesGuido.pdb
+C:\Users\USUARIO\Desktop\RegistroAportesGuido\obj\Debug\net8.0\RegistroAportesGuido.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Desktop\RegistroAportesGuido\obj\Debug\net8.0\RegistroAportesGuido.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Desktop\RegistroAportesGuido\obj\Debug\net8.0\RegistroAportesGuido.AssemblyInfo.cs
+C:\Users\USUARIO\Desktop\RegistroAportesGuido\obj\Debug\net8.0\RegistroAportesGuido.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Desktop\RegistroAportesGuido\obj\Debug\net8.0\RegistroAportesGuido.dll
+C:\Users\USUARIO\Desktop\RegistroAportesGuido\obj\Debug\net8.0\refint\RegistroAportesGuido.dll
+C:\Users\USUARIO\Desktop\RegistroAportesGuido\obj\Debug\net8.0\RegistroAportesGuido.pdb
+C:\Users\USUARIO\Desktop\RegistroAportesGuido\obj\Debug\net8.0\RegistroAportesGuido.genruntimeconfig.cache
+C:\Users\USUARIO\Desktop\RegistroAportesGuido\obj\Debug\net8.0\ref\RegistroAportesGuido.dll
